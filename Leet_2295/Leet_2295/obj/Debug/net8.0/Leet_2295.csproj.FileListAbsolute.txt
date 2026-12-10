@@ -1,0 +1,14 @@
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\bin\Debug\net8.0\Leet_2295.exe
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\bin\Debug\net8.0\Leet_2295.deps.json
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\bin\Debug\net8.0\Leet_2295.runtimeconfig.json
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\bin\Debug\net8.0\Leet_2295.dll
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\bin\Debug\net8.0\Leet_2295.pdb
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\Leet_2295.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\Leet_2295.AssemblyInfoInputs.cache
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\Leet_2295.AssemblyInfo.cs
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\Leet_2295.csproj.CoreCompileInputs.cache
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\Leet_2295.dll
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\refint\Leet_2295.dll
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\Leet_2295.pdb
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\Leet_2295.genruntimeconfig.cache
+C:\Users\Surya J\OneDrive\Desktop\LeetCode_Uploader\Leet_2295\Leet_2295\obj\Debug\net8.0\ref\Leet_2295.dll
